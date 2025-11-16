@@ -1,0 +1,25 @@
+{
+  "name": "multilang-essentials-ep",
+  "displayName": "VCT MultiLang Essentials",
+  "description": "",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.106.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:vcth4nh/vscode-ep-multilang-essentials"
+  },
+  "pricing": "Free",
+  "publisher": "vcth4nh",
+  "categories": [
+    "Extension Packs"
+  ],
+  "extensionPack": [
+    "golang.go",
+    "redhat.java",
+    "bmewburn.vscode-intelephense-client",
+    "ms-python.python",
+    "rust-lang.rust-analyzer"
+  ]
+}
