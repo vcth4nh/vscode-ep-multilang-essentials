@@ -2,7 +2,7 @@
   "name": "multilang-essentials-ep",
   "displayName": "VCT MultiLang Essentials",
   "description": "",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "engines": {
     "vscode": "^1.106.0"
   },
